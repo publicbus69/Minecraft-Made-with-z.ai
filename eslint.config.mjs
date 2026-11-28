@@ -41,7 +41,7 @@ const eslintConfig = [...nextCoreWebVitals, ...nextTypescript, {
     "no-redeclare": "off",
     "no-undef": "off",
     "no-unreachable": "off",
-    "no-useless-escape": "off"
+    "no-useless-escape": "off",
   },
 }, {
   ignores: ["node_modules/**", ".next/**", "out/**", "build/**", "next-env.d.ts", "examples/**", "skills"]
