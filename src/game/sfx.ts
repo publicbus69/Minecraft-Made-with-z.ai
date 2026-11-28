@@ -135,4 +135,11 @@ export class Sfx {
     this.burst(700, 0.09, 0.3);
     this.tone(320, 260, 0.08, 0.1);
   }
+
+  /** creeper detonation — deep thump + debris */
+  boom(): void {
+    this.burst(180, 0.7, 0.5, 'lowpass', 1.6);
+    this.tone(120, 32, 0.75, 0.42, 'sawtooth');
+    this.burst(900, 0.28, 0.22, 'lowpass', 1.2);
+  }
 }
